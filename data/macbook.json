@@ -1,0 +1,503 @@
+{
+  "2025-06-18": {
+    "cursor-account": {
+      "Cursor": 582228
+    }
+  },
+  "2025-06-23": {
+    "cursor-account": {
+      "Cursor": 12012154
+    }
+  },
+  "2025-06-24": {
+    "cursor-account": {
+      "Cursor": 41367278
+    }
+  },
+  "2025-06-25": {
+    "cursor-account": {
+      "Cursor": 1209307
+    }
+  },
+  "2025-06-26": {
+    "cursor-account": {
+      "Cursor": 1961520
+    }
+  },
+  "2025-07-01": {
+    "cursor-account": {
+      "Cursor": 4052292
+    }
+  },
+  "2025-07-03": {
+    "cursor-account": {
+      "Cursor": 4549403
+    }
+  },
+  "2025-07-07": {
+    "cursor-account": {
+      "Cursor": 2931873
+    }
+  },
+  "2025-07-08": {
+    "cursor-account": {
+      "Cursor": 3721678
+    }
+  },
+  "2025-07-10": {
+    "cursor-account": {
+      "Cursor": 9064497
+    }
+  },
+  "2025-07-11": {
+    "cursor-account": {
+      "Cursor": 10205792
+    }
+  },
+  "2025-07-12": {
+    "cursor-account": {
+      "Cursor": 7669720
+    }
+  },
+  "2025-07-13": {
+    "cursor-account": {
+      "Cursor": 1366206
+    }
+  },
+  "2025-07-14": {
+    "cursor-account": {
+      "Cursor": 283529
+    }
+  },
+  "2026-09-08": {
+    "dsh": {
+      "DeepSeek": 4461316
+    }
+  },
+  "2026-09-09": {
+    "dsh": {
+      "DeepSeek": 64840381
+    }
+  },
+  "2026-09-10": {
+    "dsh": {
+      "DeepSeek": 20203905
+    }
+  },
+  "2026-10-14": {
+    "dsh": {
+      "DeepSeek": 3673737
+    }
+  },
+  "2026-10-20": {
+    "kilo": {
+      "Other": 751446
+    }
+  },
+  "2026-10-22": {
+    "dsh": {
+      "DeepSeek": 47195168
+    }
+  },
+  "2026-10-23": {
+    "dsh": {
+      "DeepSeek": 19729317
+    },
+    "kilo": {
+      "Anthropic": 3623762
+    }
+  },
+  "2026-10-27": {
+    "dsh": {
+      "DeepSeek": 381030
+    },
+    "kilo": {
+      "Anthropic": 20946350
+    }
+  },
+  "2026-10-28": {
+    "kilo": {
+      "Anthropic": 55700941
+    }
+  },
+  "2026-10-29": {
+    "kilo": {
+      "Anthropic": 14690405
+    }
+  },
+  "2026-10-30": {
+    "antigravity": {
+      "Antigravity": 28589362
+    },
+    "kilo": {
+      "Anthropic": 18987912
+    }
+  },
+  "2026-11-02": {
+    "antigravity": {
+      "Antigravity": 1867590
+    }
+  },
+  "2026-11-03": {
+    "antigravity": {
+      "Antigravity": 76066941
+    }
+  },
+  "2026-11-04": {
+    "dsh": {
+      "DeepSeek": 31366722
+    }
+  },
+  "2026-11-05": {
+    "antigravity": {
+      "Antigravity": 77169058
+    },
+    "dsh": {
+      "DeepSeek": 2090321
+    }
+  },
+  "2026-11-09": {
+    "antigravity": {
+      "Antigravity": 2070424
+    }
+  },
+  "2026-11-10": {
+    "dsh": {
+      "DeepSeek": 10991733
+    }
+  },
+  "2026-11-11": {
+    "dsh": {
+      "DeepSeek": 9010905
+    },
+    "kilo": {
+      "Anthropic": 666947
+    }
+  },
+  "2026-11-12": {
+    "antigravity": {
+      "Antigravity": 11350
+    },
+    "kilo": {
+      "Anthropic": 3524201
+    }
+  },
+  "2026-11-13": {
+    "dsh": {
+      "DeepSeek": 7969093
+    },
+    "kilo": {
+      "Anthropic": 1227419
+    }
+  },
+  "2026-11-14": {
+    "kilo": {
+      "Anthropic": 15705200
+    }
+  },
+  "2026-11-16": {
+    "dsh": {
+      "DeepSeek": 130968583
+    },
+    "kilo": {
+      "Anthropic": 8097678
+    }
+  },
+  "2026-11-17": {
+    "dsh": {
+      "DeepSeek": 44318615
+    }
+  },
+  "2026-11-18": {
+    "antigravity": {
+      "Antigravity": 10070580
+    },
+    "dsh": {
+      "DeepSeek": 25315465
+    },
+    "kilo": {
+      "Anthropic": 4323840
+    }
+  },
+  "2026-11-19": {
+    "dsh": {
+      "DeepSeek": 9189296
+    }
+  },
+  "2026-11-22": {
+    "dsh": {
+      "DeepSeek": 16698831
+    }
+  },
+  "2026-11-23": {
+    "dsh": {
+      "DeepSeek": 92387677
+    }
+  },
+  "2026-11-24": {
+    "antigravity": {
+      "Antigravity": 753546
+    },
+    "dsh": {
+      "DeepSeek": 135918403
+    }
+  },
+  "2026-11-25": {
+    "antigravity": {
+      "Antigravity": 12260140
+    },
+    "claude": {
+      "Anthropic": 91725181
+    },
+    "cursor-account": {
+      "Cursor": 46956149
+    },
+    "cursor-local": {
+      "Cursor": 42677086
+    },
+    "dsh": {
+      "DeepSeek": 23970558
+    }
+  },
+  "2026-11-26": {
+    "antigravity": {
+      "Antigravity": 64724723
+    },
+    "claude": {
+      "Anthropic": 58752628
+    },
+    "cursor-account": {
+      "Cursor": 13089093
+    },
+    "cursor-local": {
+      "Cursor": 13089093
+    }
+  },
+  "2026-11-30": {
+    "antigravity": {
+      "Antigravity": 3465515
+    },
+    "claude": {
+      "Anthropic": 86888186
+    },
+    "cursor-account": {
+      "Cursor": 1028186
+    },
+    "cursor-local": {
+      "Cursor": 144328
+    }
+  },
+  "2026-12-01": {
+    "antigravity": {
+      "Antigravity": 426848
+    },
+    "claude": {
+      "Anthropic": 128978467
+    },
+    "dsh": {
+      "DeepSeek": 1194643
+    }
+  },
+  "2026-12-02": {
+    "claude": {
+      "Anthropic": 132553796
+    }
+  },
+  "2026-12-03": {
+    "antigravity": {
+      "Antigravity": 5077352
+    },
+    "claude": {
+      "Anthropic": 93029060
+    },
+    "dsh": {
+      "DeepSeek": 12327862
+    }
+  },
+  "2026-12-04": {
+    "antigravity": {
+      "Antigravity": 237316
+    },
+    "claude": {
+      "Anthropic": 59410433
+    },
+    "dsh": {
+      "DeepSeek": 2688416
+    }
+  },
+  "2026-12-06": {
+    "claude": {
+      "Anthropic": 188716603
+    }
+  },
+  "2026-12-07": {
+    "antigravity": {
+      "Antigravity": 11888
+    },
+    "claude": {
+      "Anthropic": 52989657
+    }
+  },
+  "2026-12-08": {
+    "antigravity": {
+      "Antigravity": 10923
+    },
+    "claude": {
+      "Anthropic": 66746538
+    }
+  },
+  "2026-12-09": {
+    "claude": {
+      "Anthropic": 45650511
+    },
+    "codex": {
+      "OpenAI": 37410
+    }
+  },
+  "2026-12-10": {
+    "claude": {
+      "Anthropic": 90161845
+    },
+    "codex": {
+      "OpenAI": 1907905
+    }
+  },
+  "2026-12-11": {
+    "claude": {
+      "Anthropic": 43201814
+    },
+    "codex": {
+      "OpenAI": 16780
+    },
+    "cursor-local": {
+      "Cursor": 1528730
+    }
+  },
+  "2026-12-14": {
+    "antigravity": {
+      "Antigravity": 183734388
+    }
+  },
+  "2026-12-15": {
+    "antigravity": {
+      "Antigravity": 67074893
+    },
+    "claude": {
+      "Anthropic": 79054733
+    }
+  },
+  "2026-12-16": {
+    "antigravity": {
+      "Antigravity": 74976764
+    },
+    "claude": {
+      "Anthropic": 132604463
+    },
+    "dsh": {
+      "DeepSeek": 14118690
+    }
+  },
+  "2026-12-17": {
+    "claude": {
+      "Anthropic": 37228261
+    },
+    "codex": {
+      "OpenAI": 148858754
+    }
+  },
+  "2026-12-18": {
+    "claude": {
+      "Anthropic": 7131795
+    },
+    "codex": {
+      "OpenAI": 287424956
+    }
+  },
+  "2026-12-19": {
+    "codex": {
+      "OpenAI": 72474290
+    }
+  },
+  "2026-12-20": {
+    "codex": {
+      "OpenAI": 129915893
+    }
+  },
+  "2026-12-21": {
+    "antigravity": {
+      "Antigravity": 3720605
+    },
+    "claude": {
+      "Anthropic": 8073996
+    },
+    "codex": {
+      "OpenAI": 367413418
+    }
+  },
+  "2026-12-22": {
+    "antigravity": {
+      "Antigravity": 16173806
+    },
+    "claude": {
+      "Anthropic": 28623649,
+      "DeepSeek": 17966787,
+      "Google": 96812,
+      "OpenAI": 802435
+    },
+    "codex": {
+      "OpenAI": 266122491
+    }
+  },
+  "2026-12-23": {
+    "antigravity": {
+      "Antigravity": 8984186
+    },
+    "claude": {
+      "Anthropic": 59256758
+    },
+    "codex": {
+      "OpenAI": 17689190
+    }
+  },
+  "2026-12-24": {
+    "antigravity": {
+      "Antigravity": 1180225
+    },
+    "claude": {
+      "Anthropic": 31962676
+    },
+    "codex": {
+      "OpenAI": 162083927
+    }
+  },
+  "2026-12-25": {
+    "antigravity": {
+      "Antigravity": 307121
+    },
+    "claude": {
+      "Anthropic": 76642207
+    },
+    "codex": {
+      "OpenAI": 64224272
+    }
+  },
+  "2026-12-26": {
+    "antigravity": {
+      "Antigravity": 6723718
+    },
+    "claude": {
+      "Anthropic": 20961332
+    },
+    "codex": {
+      "OpenAI": 144102453
+    }
+  },
+  "2026-12-27": {
+    "antigravity": {
+      "Antigravity": 26584515
+    },
+    "codex": {
+      "OpenAI": 72613895
+    }
+  }
+}

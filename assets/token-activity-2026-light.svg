@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 241" width="855" height="241" role="img" aria-label="Token activity heatmap for 2026: 11.3B tokens. Companies: Anthropic 45.3%, DeepSeek 26.9%, Cursor 11.0%, Antigravity 6.7%, OpenAI 5.8%, Other 4.2%." font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>
-<text x="855" y="24" font-size="13" text-anchor="end"><tspan fill="#1F1F23" font-weight="600">11.3B</tspan><tspan fill="#6E6E76" dx="5">tokens in 2026</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 241" width="855" height="241" role="img" aria-label="Token activity heatmap for 2026: 16.3B tokens. Companies: Anthropic 42.3%, DeepSeek 23.2%, OpenAI 14.7%, Antigravity 8.8%, Cursor 8.0%, Other 2.9%." font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>
+<text x="855" y="24" font-size="13" text-anchor="end"><tspan fill="#1F1F23" font-weight="600">16.3B</tspan><tspan fill="#6E6E76" dx="5">tokens in 2026</tspan></text>
 <rect x="0.0" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="0.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="0.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-01-03: 965,194 tokens</title></rect>
@@ -13,20 +13,20 @@
 <rect x="32.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="32.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="32.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-01-13: 4,035,660 tokens</title></rect>
-<rect x="32.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-01-14: 3,062,080 tokens</title></rect>
+<rect x="32.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-01-14: 3,062,080 tokens</title></rect>
 <rect x="32.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="32.4" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-01-16: 11,740,410 tokens</title></rect>
 <rect x="32.4" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="48.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-01-18: 11,315,155 tokens</title></rect>
 <rect x="48.6" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-01-19: 6,957,432 tokens</title></rect>
-<rect x="48.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-01-20: 14,747,059 tokens</title></rect>
+<rect x="48.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-01-20: 14,747,059 tokens</title></rect>
 <rect x="48.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-01-21: 522,353 tokens</title></rect>
 <rect x="48.6" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-01-22: 3,918,319 tokens</title></rect>
 <rect x="48.6" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="48.6" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-01-24: 48,128,674 tokens</title></rect>
 <rect x="64.8" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-01-25: 10,149,118 tokens</title></rect>
 <rect x="64.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="64.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-01-27: 15,950,207 tokens</title></rect>
+<rect x="64.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-01-27: 15,950,207 tokens</title></rect>
 <rect x="64.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-01-28: 23,521,425 tokens</title></rect>
 <rect x="64.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-01-29: 17,101,124 tokens</title></rect>
 <rect x="64.8" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-01-30: 5,901,437 tokens</title></rect>
@@ -49,7 +49,7 @@
 <rect x="113.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="113.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="113.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-02-18: 8,800,107 tokens</title></rect>
-<rect x="113.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-02-19: 37,274,972 tokens</title></rect>
+<rect x="113.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-02-19: 37,274,972 tokens</title></rect>
 <rect x="113.4" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-02-20: 28,338,653 tokens</title></rect>
 <rect x="113.4" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-02-21: 523,747 tokens</title></rect>
 <rect x="129.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
@@ -79,12 +79,12 @@
 <rect x="178.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-03-18: 56,784,840 tokens</title></rect>
 <rect x="178.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-03-19: 6,094,597 tokens</title></rect>
 <rect x="178.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-03-20: 1,078,586 tokens</title></rect>
-<rect x="178.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-03-21: 41,620,016 tokens</title></rect>
+<rect x="178.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-03-21: 41,620,016 tokens</title></rect>
 <rect x="194.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-03-22: 20,329,826 tokens</title></rect>
 <rect x="194.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-03-23: 4,256,579 tokens</title></rect>
 <rect x="194.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-03-24: 5,622,527 tokens</title></rect>
 <rect x="194.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-03-25: 33,972,580 tokens</title></rect>
-<rect x="194.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-03-26: 14,069,541 tokens</title></rect>
+<rect x="194.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-03-26: 14,069,541 tokens</title></rect>
 <rect x="194.4" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-03-27: 12,054,463 tokens</title></rect>
 <rect x="194.4" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-03-28: 29,246,554 tokens</title></rect>
 <rect x="210.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-03-29: 6,451,210 tokens</title></rect>
@@ -95,7 +95,7 @@
 <rect x="210.6" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-04-03: 25,346,908 tokens</title></rect>
 <rect x="210.6" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="226.8" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="226.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-04-06: 13,896,359 tokens</title></rect>
+<rect x="226.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-04-06: 13,896,359 tokens</title></rect>
 <rect x="226.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="226.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-04-08: 18,262,806 tokens</title></rect>
 <rect x="226.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
@@ -103,19 +103,19 @@
 <rect x="226.8" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="243.0" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-04-12: 86,713 tokens</title></rect>
 <rect x="243.0" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-04-13: 1,761,974 tokens</title></rect>
-<rect x="243.0" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-04-14: 13,800,498 tokens</title></rect>
+<rect x="243.0" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-04-14: 13,800,498 tokens</title></rect>
 <rect x="243.0" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-04-15: 379,376 tokens</title></rect>
 <rect x="243.0" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-04-16: 25,940 tokens</title></rect>
 <rect x="243.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-04-17: 24,624,196 tokens</title></rect>
 <rect x="243.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-04-18: 21,856,820 tokens</title></rect>
 <rect x="259.2" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="259.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-04-20: 26,158,193 tokens</title></rect>
-<rect x="259.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-04-21: 15,420,532 tokens</title></rect>
+<rect x="259.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-04-21: 15,420,532 tokens</title></rect>
 <rect x="259.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-04-22: 52,725,496 tokens</title></rect>
 <rect x="259.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-04-23: 609,711 tokens</title></rect>
 <rect x="259.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-04-24: 7,152,754 tokens</title></rect>
 <rect x="259.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-04-25: 1,154,405 tokens</title></rect>
-<rect x="275.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-04-26: 35,585,892 tokens</title></rect>
+<rect x="275.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-04-26: 35,585,892 tokens</title></rect>
 <rect x="275.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-04-27: 4,517,177 tokens</title></rect>
 <rect x="275.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="275.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-04-29: 23,207,692 tokens</title></rect>
@@ -132,11 +132,11 @@
 <rect x="307.8" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="307.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="307.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="307.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-05-13: 12,817,606 tokens</title></rect>
+<rect x="307.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-05-13: 12,817,606 tokens</title></rect>
 <rect x="307.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-05-14: 102,422 tokens</title></rect>
 <rect x="307.8" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-05-15: 12,007,957 tokens</title></rect>
 <rect x="307.8" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-05-16: 4,113,156 tokens</title></rect>
-<rect x="324.0" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-05-17: 41,510,090 tokens</title></rect>
+<rect x="324.0" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-05-17: 41,510,090 tokens</title></rect>
 <rect x="324.0" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-05-18: 50,239,899 tokens</title></rect>
 <rect x="324.0" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-05-19: 384,266,468 tokens</title></rect>
 <rect x="324.0" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-05-20: 50,891,525 tokens</title></rect>
@@ -155,20 +155,20 @@
 <rect x="356.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="356.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-06-03: 71,052 tokens</title></rect>
 <rect x="356.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="356.4" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-06-05: 15,216,419 tokens</title></rect>
+<rect x="356.4" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-06-05: 15,216,419 tokens</title></rect>
 <rect x="356.4" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-06-06: 6,737,626 tokens</title></rect>
 <rect x="372.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-06-07: 72,673,753 tokens</title></rect>
 <rect x="372.6" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-06-08: 29,078,174 tokens</title></rect>
 <rect x="372.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-06-09: 19,109,317 tokens</title></rect>
 <rect x="372.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-06-10: 76,445,301 tokens</title></rect>
-<rect x="372.6" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-06-11: 38,907,623 tokens</title></rect>
+<rect x="372.6" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-06-11: 38,907,623 tokens</title></rect>
 <rect x="372.6" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-06-12: 1,950,174 tokens</title></rect>
 <rect x="372.6" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="388.8" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="388.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-06-15: 175,830,990 tokens</title></rect>
 <rect x="388.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-06-16: 3,939,302 tokens</title></rect>
 <rect x="388.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-06-17: 5,352,879 tokens</title></rect>
-<rect x="388.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-06-18: 40,685,897 tokens</title></rect>
+<rect x="388.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-06-18: 40,685,897 tokens</title></rect>
 <rect x="388.8" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-06-19: 265,270,450 tokens</title></rect>
 <rect x="388.8" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="405.0" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
@@ -178,11 +178,11 @@
 <rect x="405.0" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-06-25: 66,529,656 tokens</title></rect>
 <rect x="405.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-06-26: 25,536,404 tokens</title></rect>
 <rect x="405.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="421.2" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-06-28: 90,362,423 tokens</title></rect>
+<rect x="421.2" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-06-28: 90,362,423 tokens</title></rect>
 <rect x="421.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-06-29: 23,407,396 tokens</title></rect>
 <rect x="421.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-06-30: 7,136,212 tokens</title></rect>
 <rect x="421.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="421.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-07-02: 98,612,638 tokens</title></rect>
+<rect x="421.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-07-02: 98,612,638 tokens</title></rect>
 <rect x="421.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-07-03: 7,141,994 tokens</title></rect>
 <rect x="421.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-07-04: 20,608,986 tokens</title></rect>
 <rect x="437.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-07-05: 33,649,209 tokens</title></rect>
@@ -193,31 +193,31 @@
 <rect x="437.4" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-07-10: 33,092,012 tokens</title></rect>
 <rect x="437.4" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="453.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-07-12: 3,682,365 tokens</title></rect>
-<rect x="453.6" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-07-13: 14,520,786 tokens</title></rect>
+<rect x="453.6" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-07-13: 14,520,786 tokens</title></rect>
 <rect x="453.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-07-14: 633,664 tokens</title></rect>
-<rect x="453.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-07-15: 2,924,852 tokens</title></rect>
+<rect x="453.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-07-15: 2,924,852 tokens</title></rect>
 <rect x="453.6" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="453.6" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="453.6" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="469.8" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="469.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="469.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-07-21: 42,516,156 tokens</title></rect>
+<rect x="469.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-07-21: 42,516,156 tokens</title></rect>
 <rect x="469.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-07-22: 8,289,791 tokens</title></rect>
 <rect x="469.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="469.8" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="469.8" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="486.0" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-07-26: 86,756,779 tokens</title></rect>
+<rect x="486.0" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-07-26: 86,756,779 tokens</title></rect>
 <rect x="486.0" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-07-27: 1,249,431 tokens</title></rect>
-<rect x="486.0" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-07-28: 2,112,677 tokens</title></rect>
+<rect x="486.0" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-07-28: 2,112,677 tokens</title></rect>
 <rect x="486.0" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-07-29: 1,279,144 tokens</title></rect>
-<rect x="486.0" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-07-30: 1,974,281 tokens</title></rect>
+<rect x="486.0" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-07-30: 1,974,281 tokens</title></rect>
 <rect x="486.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-07-31: 161,870 tokens</title></rect>
 <rect x="486.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-08-01: 735,988 tokens</title></rect>
 <rect x="502.2" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-08-02: 55,427,756 tokens</title></rect>
 <rect x="502.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-08-03: 111,680 tokens</title></rect>
 <rect x="502.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-08-04: 1,377,999 tokens</title></rect>
-<rect x="502.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-08-05: 41,175,544 tokens</title></rect>
-<rect x="502.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-08-06: 15,835,255 tokens</title></rect>
+<rect x="502.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-08-05: 41,175,544 tokens</title></rect>
+<rect x="502.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-08-06: 15,835,255 tokens</title></rect>
 <rect x="502.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="502.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="518.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
@@ -227,8 +227,8 @@
 <rect x="518.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-08-13: 54,204 tokens</title></rect>
 <rect x="518.4" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-08-14: 92,862 tokens</title></rect>
 <rect x="518.4" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="534.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-08-16: 2,324,573 tokens</title></rect>
-<rect x="534.6" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-08-17: 47,573,054 tokens</title></rect>
+<rect x="534.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-08-16: 2,324,573 tokens</title></rect>
+<rect x="534.6" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-08-17: 47,573,054 tokens</title></rect>
 <rect x="534.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-08-18: 3,207,500 tokens</title></rect>
 <rect x="534.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="534.6" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-08-20: 259,099 tokens</title></rect>
@@ -237,7 +237,7 @@
 <rect x="550.8" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-08-23: 250,580 tokens</title></rect>
 <rect x="550.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-08-24: 28,272,061 tokens</title></rect>
 <rect x="550.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-08-25: 8,718,060 tokens</title></rect>
-<rect x="550.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-08-26: 35,278,870 tokens</title></rect>
+<rect x="550.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-08-26: 35,278,870 tokens</title></rect>
 <rect x="550.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-08-27: 68,145,357 tokens</title></rect>
 <rect x="550.8" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-08-28: 55,130,458 tokens</title></rect>
 <rect x="550.8" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
@@ -246,33 +246,33 @@
 <rect x="567.0" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-09-01: 128,180,380 tokens</title></rect>
 <rect x="567.0" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-02: 55,655,795 tokens</title></rect>
 <rect x="567.0" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-03: 67,007,229 tokens</title></rect>
-<rect x="567.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-09-04: 111,644,104 tokens</title></rect>
+<rect x="567.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-04: 111,644,104 tokens</title></rect>
 <rect x="567.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="583.2" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="583.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-09-07: 115,679,727 tokens</title></rect>
-<rect x="583.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-08: 37,847,205 tokens</title></rect>
-<rect x="583.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-09: 24,954,822 tokens</title></rect>
-<rect x="583.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-10: 14,249,618 tokens</title></rect>
-<rect x="583.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-11: 41,608,452 tokens</title></rect>
-<rect x="583.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-12: 45,346,835 tokens</title></rect>
-<rect x="599.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-09-13: 103,933,970 tokens</title></rect>
+<rect x="583.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-07: 115,679,727 tokens</title></rect>
+<rect x="583.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-08: 42,308,521 tokens</title></rect>
+<rect x="583.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-09: 89,795,203 tokens</title></rect>
+<rect x="583.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-10: 34,453,523 tokens</title></rect>
+<rect x="583.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-11: 41,608,452 tokens</title></rect>
+<rect x="583.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-12: 45,346,835 tokens</title></rect>
+<rect x="599.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-13: 103,933,970 tokens</title></rect>
 <rect x="599.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-09-14: 129,519,155 tokens</title></rect>
 <rect x="599.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-15: 69,148,962 tokens</title></rect>
 <rect x="599.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-09-16: 176,324,595 tokens</title></rect>
-<rect x="599.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-17: 15,256,962 tokens</title></rect>
+<rect x="599.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-09-17: 15,256,962 tokens</title></rect>
 <rect x="599.4" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-09-18: 152,604,781 tokens</title></rect>
 <rect x="599.4" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-19: 65,400,234 tokens</title></rect>
-<rect x="615.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-20: 43,263,040 tokens</title></rect>
+<rect x="615.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-20: 43,263,040 tokens</title></rect>
 <rect x="615.6" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-21: 57,526,577 tokens</title></rect>
-<rect x="615.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-22: 36,061,003 tokens</title></rect>
+<rect x="615.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-22: 36,061,003 tokens</title></rect>
 <rect x="615.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-09-23: 116,247,253 tokens</title></rect>
 <rect x="615.6" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-24: 35,195,314 tokens</title></rect>
 <rect x="615.6" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="615.6" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="631.8" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="631.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-28: 47,746,669 tokens</title></rect>
-<rect x="631.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-09-29: 90,325,331 tokens</title></rect>
-<rect x="631.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-30: 36,603,377 tokens</title></rect>
+<rect x="631.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-28: 47,746,669 tokens</title></rect>
+<rect x="631.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-09-29: 90,325,331 tokens</title></rect>
+<rect x="631.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-09-30: 36,603,377 tokens</title></rect>
 <rect x="631.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-10-01: 1,954,345 tokens</title></rect>
 <rect x="631.8" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="631.8" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
@@ -284,83 +284,83 @@
 <rect x="648.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-09: 137,955,910 tokens</title></rect>
 <rect x="648.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-10: 78,963,911 tokens</title></rect>
 <rect x="664.2" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-10-11: 537,836 tokens</title></rect>
-<rect x="664.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-12: 105,542,238 tokens</title></rect>
+<rect x="664.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-12: 105,542,238 tokens</title></rect>
 <rect x="664.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-13: 148,457,177 tokens</title></rect>
-<rect x="664.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-14: 279,360,872 tokens</title></rect>
+<rect x="664.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-14: 283,034,609 tokens</title></rect>
 <rect x="664.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-15: 155,412,255 tokens</title></rect>
 <rect x="664.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-16: 291,934,229 tokens</title></rect>
 <rect x="664.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-17: 56,300,879 tokens</title></rect>
 <rect x="680.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-18: 215,049,841 tokens</title></rect>
 <rect x="680.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-19: 345,076,593 tokens</title></rect>
-<rect x="680.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-20: 117,812,750 tokens</title></rect>
+<rect x="680.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-20: 118,564,196 tokens</title></rect>
 <rect x="680.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-21: 179,468,951 tokens</title></rect>
-<rect x="680.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-22: 75,878,326 tokens</title></rect>
-<rect x="680.4" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-10-23: 26,977,360 tokens</title></rect>
+<rect x="680.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-10-22: 123,073,494 tokens</title></rect>
+<rect x="680.4" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-23: 50,330,439 tokens</title></rect>
 <rect x="680.4" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-10-24: 620,379 tokens</title></rect>
 <rect x="696.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="696.6" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-26: 65,352,538 tokens</title></rect>
-<rect x="696.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-27: 79,490,172 tokens</title></rect>
-<rect x="696.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-28: 50,994,929 tokens</title></rect>
-<rect x="696.6" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-29: 38,999,671 tokens</title></rect>
-<rect x="696.6" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-10-30: 13,634,479 tokens</title></rect>
+<rect x="696.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-27: 100,817,552 tokens</title></rect>
+<rect x="696.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-28: 106,695,870 tokens</title></rect>
+<rect x="696.6" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-29: 53,690,076 tokens</title></rect>
+<rect x="696.6" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-30: 61,211,753 tokens</title></rect>
 <rect x="696.6" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-10-31: 80,443,946 tokens</title></rect>
-<rect x="712.8" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-01: 84,998,903 tokens</title></rect>
-<rect x="712.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-02: 90,118,123 tokens</title></rect>
-<rect x="712.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-03: 103,769,477 tokens</title></rect>
-<rect x="712.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-11-04: 10,418,718 tokens</title></rect>
-<rect x="712.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-05: 102,316,268 tokens</title></rect>
+<rect x="712.8" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-11-01: 84,998,903 tokens</title></rect>
+<rect x="712.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-11-02: 91,985,713 tokens</title></rect>
+<rect x="712.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-03: 179,836,418 tokens</title></rect>
+<rect x="712.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-11-04: 41,785,440 tokens</title></rect>
+<rect x="712.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-05: 181,575,647 tokens</title></rect>
 <rect x="712.8" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="712.8" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-11-07: 1,550,875 tokens</title></rect>
 <rect x="729.0" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="729.0" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-09: 187,127,747 tokens</title></rect>
-<rect x="729.0" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-10: 213,776,803 tokens</title></rect>
-<rect x="729.0" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-11: 96,926,762 tokens</title></rect>
-<rect x="729.0" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-12: 244,356,000 tokens</title></rect>
-<rect x="729.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-11-13: 30,001,750 tokens</title></rect>
-<rect x="729.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-11-14: 14,075,465 tokens</title></rect>
+<rect x="729.0" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-09: 189,198,171 tokens</title></rect>
+<rect x="729.0" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-10: 224,768,536 tokens</title></rect>
+<rect x="729.0" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-11-11: 106,604,614 tokens</title></rect>
+<rect x="729.0" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-12: 247,891,551 tokens</title></rect>
+<rect x="729.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-11-13: 39,198,262 tokens</title></rect>
+<rect x="729.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-11-14: 29,780,665 tokens</title></rect>
 <rect x="745.2" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-11-15: 3,594,548 tokens</title></rect>
-<rect x="745.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-16: 110,790,065 tokens</title></rect>
-<rect x="745.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-17: 257,250,782 tokens</title></rect>
-<rect x="745.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-18: 229,795,660 tokens</title></rect>
-<rect x="745.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-11-19: 77,202,251 tokens</title></rect>
-<rect x="745.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-20: 92,568,657 tokens</title></rect>
+<rect x="745.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-16: 249,856,326 tokens</title></rect>
+<rect x="745.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-17: 301,569,397 tokens</title></rect>
+<rect x="745.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-18: 269,505,545 tokens</title></rect>
+<rect x="745.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-11-19: 86,391,547 tokens</title></rect>
+<rect x="745.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-11-20: 92,568,657 tokens</title></rect>
 <rect x="745.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-11-21: 30,621,003 tokens</title></rect>
-<rect x="761.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-22: 215,193,355 tokens</title></rect>
-<rect x="761.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-23: 244,857,993 tokens</title></rect>
-<rect x="761.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-24: 188,253,071 tokens</title></rect>
-<rect x="761.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-11-25: 37,566,828 tokens</title></rect>
-<rect x="761.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
+<rect x="761.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-22: 231,892,186 tokens</title></rect>
+<rect x="761.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-23: 337,245,670 tokens</title></rect>
+<rect x="761.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-24: 324,925,020 tokens</title></rect>
+<rect x="761.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-25: 212,478,856 tokens</title></rect>
+<rect x="761.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-11-26: 136,566,444 tokens</title></rect>
 <rect x="761.4" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="761.4" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="777.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="777.6" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="777.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="777.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="777.6" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="777.6" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
+<rect x="777.6" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-11-30: 91,381,887 tokens</title></rect>
+<rect x="777.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-01: 130,599,958 tokens</title></rect>
+<rect x="777.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-02: 132,553,796 tokens</title></rect>
+<rect x="777.6" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-12-03: 110,434,274 tokens</title></rect>
+<rect x="777.6" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-12-04: 62,336,165 tokens</title></rect>
 <rect x="777.6" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="793.8" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="793.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="793.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="793.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="793.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="793.8" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
+<rect x="793.8" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-06: 188,716,603 tokens</title></rect>
+<rect x="793.8" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-12-07: 53,001,545 tokens</title></rect>
+<rect x="793.8" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-12-08: 66,757,461 tokens</title></rect>
+<rect x="793.8" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-12-09: 45,687,921 tokens</title></rect>
+<rect x="793.8" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-12-10: 92,069,750 tokens</title></rect>
+<rect x="793.8" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-12-11: 44,747,324 tokens</title></rect>
 <rect x="793.8" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="810.0" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="810.0" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="810.0" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="810.0" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="810.0" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="810.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="810.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="826.2" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="826.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="826.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="826.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="826.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="826.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="826.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="842.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
+<rect x="810.0" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-14: 183,734,388 tokens</title></rect>
+<rect x="810.0" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-15: 146,129,626 tokens</title></rect>
+<rect x="810.0" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-16: 221,699,917 tokens</title></rect>
+<rect x="810.0" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-17: 186,087,015 tokens</title></rect>
+<rect x="810.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-18: 294,556,751 tokens</title></rect>
+<rect x="810.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-12-19: 72,474,290 tokens</title></rect>
+<rect x="826.2" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-20: 129,915,893 tokens</title></rect>
+<rect x="826.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-21: 379,208,019 tokens</title></rect>
+<rect x="826.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-22: 329,785,980 tokens</title></rect>
+<rect x="826.2" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-12-23: 85,930,134 tokens</title></rect>
+<rect x="826.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-24: 195,226,828 tokens</title></rect>
+<rect x="826.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-25: 141,173,600 tokens</title></rect>
+<rect x="826.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-26: 171,787,503 tokens</title></rect>
+<rect x="842.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-12-27: 99,198,410 tokens</title></rect>
 <rect x="842.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="842.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="842.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
@@ -379,17 +379,17 @@
 <text x="793.8" y="172.6" font-size="12" fill="#6E6E76">Dec</text>
 <text x="0" y="206.6" font-size="12.5" fill="#6E6E76">Companies</text>
 <circle cx="81.0" cy="202.1" r="4.5" fill="#D97757"/>
-<text x="92.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Anthropic</tspan><tspan fill="#6E6E76" dx="6">45.3%</tspan></text>
+<text x="92.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Anthropic</tspan><tspan fill="#6E6E76" dx="6">42.3%</tspan></text>
 <circle cx="193.0" cy="202.1" r="4.5" fill="#4D6BFE"/>
-<text x="204.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">DeepSeek</tspan><tspan fill="#6E6E76" dx="6">26.9%</tspan></text>
-<circle cx="305.0" cy="202.1" r="4.5" fill="#9A8F7A"/>
-<text x="316.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Cursor</tspan><tspan fill="#6E6E76" dx="6">11.0%</tspan></text>
+<text x="204.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">DeepSeek</tspan><tspan fill="#6E6E76" dx="6">23.2%</tspan></text>
+<circle cx="305.0" cy="202.1" r="4.5" fill="#6B6F9D"/>
+<text x="316.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">OpenAI</tspan><tspan fill="#6E6E76" dx="6">14.7%</tspan></text>
 <circle cx="417.0" cy="202.1" r="4.5" fill="#1A73E8"/>
-<text x="428.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Antigravity</tspan><tspan fill="#6E6E76" dx="6">6.7%</tspan></text>
-<circle cx="529.0" cy="202.1" r="4.5" fill="#6B6F9D"/>
-<text x="540.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">OpenAI</tspan><tspan fill="#6E6E76" dx="6">5.8%</tspan></text>
+<text x="428.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Antigravity</tspan><tspan fill="#6E6E76" dx="6">8.8%</tspan></text>
+<circle cx="529.0" cy="202.1" r="4.5" fill="#9A8F7A"/>
+<text x="540.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Cursor</tspan><tspan fill="#6E6E76" dx="6">8.0%</tspan></text>
 <circle cx="641.0" cy="202.1" r="4.5" fill="#C9C9D1"/>
-<text x="652.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Other</tspan><tspan fill="#6E6E76" dx="6">4.2%</tspan></text>
+<text x="652.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Other</tspan><tspan fill="#6E6E76" dx="6">2.9%</tspan></text>
 <text x="746.4" y="234.6" font-size="11.5" fill="#6E6E76" text-anchor="end">Less</text>
 <rect x="750.4" y="224.6" width="11" height="11" rx="2.6" fill="#EFEFF1"/>
 <rect x="763.9" y="224.6" width="11" height="11" rx="2.6" fill="#FBE3D6"/>
