@@ -45,7 +45,8 @@ class TestSync(unittest.TestCase):
                                 if float(r.get("width")) == 13}
                         self.assertEqual(len(grid), days)
                         eaten = []
-                        background = []
+                        gray = next(r.get("fill") for r in grid.values()
+                                    if r.find("{*}title") is None)
                         for r in snake.findall(".//{*}rect"):
                             key = (r.get("x"), r.get("y"))
                             if key not in grid:
@@ -56,20 +57,18 @@ class TestSync(unittest.TestCase):
                             self.assertEqual(len(names), int(original.find("{*}title") is not None))
                             eaten.extend(names)
                             if not names:
-                                kind, name = r.get("class", "").split()
-                                self.assertEqual(kind, "blank")
-                                background.append(name)
+                                self.assertEqual(r.get("fill"), gray)
+                                self.assertFalse(r.get("class"))
+                                self.assertFalse(r.get("style"))
                         self.assertFalse(grid)
                         self.assertCountEqual(eaten, [f"e{i}" for i in range(active)])
                         css = snake.findtext(".//{*}style")
-                        self.assertEqual(len(background), days-active)
-                        self.assertIn("rest", background)
-                        self.assertTrue(any(name.startswith("pass") for name in background))
-                        for name in set(background):
+                        frames = re.findall(r"@keyframes\s+(e\d+)\{(.*?\})\}", css)
+                        self.assertCountEqual([name for name, _ in frames], eaten)
+                        for name, rules in frames:
                             self.assertIn(f".{name}{{animation-name:{name}}}", css)
-                            frames = css.split(f"@keyframes {name}{{", 1)[1].split(f".{name}{{", 1)[0]
-                            self.assertTrue(frames.endswith(",100%{opacity:0}}"))
-                        self.assertCountEqual(re.findall(r"@keyframes\s+(e\d+)\b", css), eaten)
+                            self.assertNotRegex(rules, r"opacity|transparent")
+                            self.assertIn("100%{fill:" + gray + "}", rules)
                         duration = int(re.search(r"animation-duration:(\d+)ms", css)[1])
                         first = float(re.search(r"@keyframes e0\{0%,([\d.]+)%", css)[1])
                         self.assertLessEqual(duration * first / 100, 200)

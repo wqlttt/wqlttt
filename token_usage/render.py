@@ -136,32 +136,14 @@ def _style(cells, trail, bites, palette):
         return f'{100 * ms / duration:.4f}%'
 
     css = ['<style>.cell,.s{shape-rendering:geometricPrecision}',
-           f'.s,.cell,.blank{{animation-duration:{duration}ms;animation-timing-function:linear;animation-iteration-count:infinite}}']
-    # Empty days never affect the route. Clear the trail under the snake,
-    # then fade the untouched background with the snake at the end.
-    crossed = {}
-    for step, pos in enumerate(trail):
-        crossed.setdefault(pos, max(start, step))
-    blanks, fades = {}, {}
-    for x, y, _, day, n in cells:
-        if n:
-            continue
-        step = crossed.get((x, y))
-        if step is None:
-            blanks[day] = 'rest'
-            fades['rest'] = (finish + 35, finish + 300)
-        else:
-            blanks[day] = f'pass{step}'
-            fades[blanks[day]] = (times[step], times[step] + 35)
-    for name, (t, end) in fades.items():
-        hold = f'0%,{at(t)}' if t else '0%'
-        css.append(f'@keyframes {name}{{{hold}{{opacity:1}}{at(end)},100%{{opacity:0}}}}'
-                   f'.{name}{{animation-name:{name}}}')
+           f'.s,.cell{{animation-duration:{duration}ms;animation-timing-function:linear;animation-iteration-count:infinite}}']
+    # The snake only clears a day's color. The calendar remains opaque.
+    empty = palette[0]
     levels = {day: level for _, _, level, day, _ in cells}
     for i, (day, step) in enumerate(bites.items()):
         t = times[step]
         color = palette[levels[day]]
-        css.append(f'@keyframes e{i}{{0%,{at(t)}{{fill:{color}}}{at(t+35)},100%{{fill:transparent}}}}'
+        css.append(f'@keyframes e{i}{{0%,{at(t)}{{fill:{color}}}{at(t+35)},100%{{fill:{empty}}}}}'
                    f'.e{i}{{animation-name:e{i}}}')
 
     for j, (size, _, color) in enumerate(SEGMENTS):
@@ -180,7 +162,7 @@ def _style(cells, trail, bites, palette):
         css.append(f'0%,{at(finish+90)}{{opacity:1}}{at(finish+300)},100%{{opacity:0}}'
                    f'100%{{transform:translate({x+delta:.1f}px,{y+delta:.1f}px)}}}}'
                    f'.s{j}{{animation-name:s{j};fill:{color}}}')
-    return ''.join(css) + '</style>', blanks
+    return ''.join(css) + '</style>'
 
 
 def _svg(year, total, legend, cells, months, theme, route):
@@ -191,21 +173,17 @@ def _svg(year, total, legend, cells, months, theme, route):
     palette = shades.split()
     height = 272 if snake else 241
     shares = ', '.join(f'{name} {p}' for name, p in legend)
-    label = (f'Token usage snake for {year}, eating only days with recorded usage. {total} tokens. {shares}.'
+    label = (f'Token usage snake for {year}, turning active days gray as it passes. {total} tokens. {shares}.'
              if snake else f'Token activity heatmap for {year}: {total} tokens. Companies: {shares}.')
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 {height}" width="855" height="{height}" role="img" aria-label="{label}" '
            '''font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>''']
-    blanks = {}
     if snake:
-        styles, blanks = _style(cells, trail, bites, palette)
-        out.append(styles)
+        out.append(_style(cells, trail, bites, palette))
     out.append(f'<text x="855" y="{22 if snake else 24}" font-size="13" text-anchor="end"><tspan fill="{color}" font-weight="600">{total}</tspan>'
                f'<tspan fill="{muted}" dx="{6 if snake else 5}">tokens in {year}</tspan></text>')
     side = '13' if snake else '13.0'
     for x, y, level, day, n in cells:
-        cls = ''
-        if snake:
-            cls = f'class="cell e{targets[day]}" ' if n else f'class="blank {blanks[day]}" '
+        cls = f'class="cell e{targets[day]}" ' if day in targets else ''
         title = f'<title>{day}: {n:,} tokens</title>' if n else ''
         end = f'>{title}</rect>' if snake or n else '/>'
         out.append(f'<rect {cls}x="{x:.1f}" y="{y:.1f}" width="{side}" height="{side}" rx="3.2" fill="{palette[level]}"{end}')

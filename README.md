@@ -1,13 +1,13 @@
 ## Token Usage
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-dark.svg?v=2a007bd5a2fe">
-  <img alt="Token usage for 2026, cells disappear after they are eaten" src="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-light.svg?v=a9a67b072608" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-dark.svg?v=4d1e5acb6b73">
+  <img alt="Token usage for 2026, active days turn gray as the snake passes" src="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-light.svg?v=703ff9fd4cdc" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2025-dark.svg?v=b723177bd3d0">
-  <img alt="Token usage for 2025, cells disappear after they are eaten" src="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2025-light.svg?v=e9be8edbf473" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2025-dark.svg?v=a294d2a56615">
+  <img alt="Token usage for 2025, active days turn gray as the snake passes" src="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2025-light.svg?v=0c2754950caf" width="100%">
 </picture>
 
 ## 🐍 My GitHub Contribution Snake
