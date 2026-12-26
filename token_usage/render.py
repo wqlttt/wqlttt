@@ -1,7 +1,7 @@
 """Render the existing profile's annual heatmaps from daily provider totals only."""
 import hashlib
 import re
-from collections import Counter, defaultdict
+from collections import Counter, defaultdict, deque
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -61,67 +61,127 @@ def _calendar(year, data):
     return cells, labels
 
 
-def _route(cells, prev):
-    # Keep the snake's starting point, then visit the nearest cell in each shade.
-    start = re.search(r'class="cell e0" x="([\d.]+)" y="([\d.]+)"', prev)
-    x, y = map(float, start.groups()) if start else (0, 46)
-    order = []
-    for level in range(6):
-        remaining = [c for c in cells if c[2] == level]
-        while remaining:
-            cell = min(remaining, key=lambda c: (x-c[0])**2 + (y-c[1])**2)
-            remaining.remove(cell)
-            order.append(cell)
-            x, y = cell[:2]
-    return order
+def _route(cells):
+    """Walk to positive days. Blank squares are transit only."""
+    columns = sorted({cell[0] for cell in cells})
+    index = {x: i for i, x in enumerate(columns)}
+    remaining = {(index[x], round((y-46)/16.2)): (level, day)
+                 for x, y, level, day, n in cells if n > 0}
+    if not remaining:
+        return [], {}
+    first = min(remaining, key=lambda p: (remaining[p][0], p))
+    x, y = first
+    # Start one step from the first bite, with the body inside the grid.
+    length = len(SEGMENTS)
+    directions = [(-1, 0), (0, -1), (0, 1), (1, 0)]
+    entries = [[(x+i*dx, y+i*dy) for i in range(length, 0, -1)] for dx, dy in directions]
+    valid = [e for e in entries if all(0 <= a < len(columns) and 0 <= b <= 6 for a, b in e)]
+    trail = min(valid, key=lambda e: sum(p in remaining for p in e))
+    trail.append(first)
+    bites = {remaining.pop(first)[1]: len(trail)-1}
+    last_col = len(columns)-1
+
+    while remaining:
+        # Cross only blank or cleared cells. A lighter shade is worth a
+        # short detour, but finish a nearby cluster before crossing the year.
+        head = trail[-1]
+        parent = {head: None}
+        queue = deque([(head, 0)])
+        best = None
+        best_cost = float('inf')
+        while queue:
+            p, distance = queue.popleft()
+            if distance >= best_cost:
+                break
+            if p in remaining:
+                cost = distance + 3 * (remaining[p][0] - 1)
+                if cost < best_cost:
+                    best, best_cost = p, cost
+                continue
+            x, y = p
+            for q in ((x+1, y), (x, y+1), (x, y-1), (x-1, y)):
+                if q in parent or not (0 <= q[0] <= last_col and 0 <= q[1] <= 6):
+                    continue
+                if p == head and q == trail[-2]:
+                    continue
+                parent[q] = p
+                queue.append((q, distance + 1))
+        if best is None:  # the only way out of a corner is back along the trail
+            trail.append(trail[-2])
+            continue
+        path = []
+        p = best
+        while p != head:
+            path.append(p)
+            p = parent[p]
+        trail.extend(reversed(path))
+        bites[remaining.pop(best)[1]] = len(trail)-1
+
+    return [(columns[x], round(46 + y*16.2, 1)) for x, y in trail], bites
 
 
-def _style(order, palette):
-    css = ['<style>.cell{shape-rendering:geometricPrecision}.s{shape-rendering:geometricPrecision;animation:84000ms linear infinite}']
-    weights = [1 if c[2] else .28 for c in order]
-    total = sum(weights)
-    elapsed = 0
-    times = []
-    for i, cell in enumerate(order):
-        t = 7 + 88 * elapsed / total
-        times.append(f'{t:.2f}')
-        elapsed += weights[i]
-        color = palette[cell[2]]
-        css.append(f'@keyframes e{i}{{0%,{t:.2f}%{{fill:{color}}}{t+.12:.2f}%,100%{{fill:transparent}}}}'
-                   f'.e{i}{{fill:{color};animation:e{i} 84000ms linear infinite}}')
+def _style(cells, trail, bites, palette):
+    # Travel quickly across gaps. The first bite is at 120 ms, independent
+    # of the number of inactive days and the total duration of the loop.
+    start = len(SEGMENTS) - 1
+    arrivals = set(bites.values())
+    times = {start: 0}
+    for i in range(start + 1, len(trail)):
+        step = 160 if i in arrivals else 48
+        times[i] = times[i-1] + (120 if i == start + 1 else step)
+    finish = times[len(trail)-1]
+    duration = max(1600, finish + 850)
 
-    def frame(t, x, y):
-        return f'{t}%{{transform:translate({x:.1f}px,{y:.1f}px)}}'
+    def at(ms):
+        return f'{100 * ms / duration:.4f}%'
 
-    x0, y0 = order[0][:2]
+    css = ['<style>.cell,.s{shape-rendering:geometricPrecision}',
+           f'.s,.cell{{animation-duration:{duration}ms;animation-timing-function:linear;animation-iteration-count:infinite}}']
+    levels = {day: level for _, _, level, day, _ in cells}
+    for i, (day, step) in enumerate(bites.items()):
+        t = times[step]
+        color = palette[levels[day]]
+        css.append(f'@keyframes e{i}{{0%,{at(t)}{{fill:{color}}}{at(t+35)},100%{{fill:transparent}}}}'
+                   f'.e{i}{{animation-name:e{i}}}')
+
     for j, (size, _, color) in enumerate(SEGMENTS):
         delta = (13 - size) / 2
-        css.append(f'@keyframes s{j}' + '{' + frame(0, x0 + delta, y0 - 22 + delta))
-        for i, t in enumerate(times):
-            x, y = order[i-j][:2] if i >= j else (x0 + 18*(i-j), y0 - 18)
-            css.append(frame(t, x + delta, y + delta))
-        css.append(frame(100, order[-1][0] + 36, order[-1][1] + delta) + '}')
-        css.append(f'.s{j}{{animation-name:s{j};fill:{color};animation-duration:84000ms;'
-                   'animation-timing-function:linear;animation-iteration-count:infinite}')
+        css.append(f'@keyframes s{j}{{')
+        for i, ms in times.items():
+            k = i-j
+            x, y = trail[k]
+            # CSS interpolates straight stretches at constant speed.
+            if start < i < len(trail)-1 and ms-times[i-1] == times[i+1]-ms:
+                a, b = trail[k-1]
+                c, d = trail[k+1]
+                if abs(a+c-2*x) < .01 and abs(b+d-2*y) < .01:
+                    continue
+            css.append(f'{at(ms)}{{transform:translate({x+delta:.1f}px,{y+delta:.1f}px)}}')
+        css.append(f'0%,{at(finish+90)}{{opacity:1}}{at(finish+300)},100%{{opacity:0}}'
+                   f'100%{{transform:translate({x+delta:.1f}px,{y+delta:.1f}px)}}}}'
+                   f'.s{j}{{animation-name:s{j};fill:{color}}}')
     return ''.join(css) + '</style>'
 
 
-def _svg(year, total, legend, cells, months, theme, snake):
+def _svg(year, total, legend, cells, months, theme, route):
+    trail, bites = route or ([], {})
+    snake = bool(bites)
+    targets = {day: i for i, day in enumerate(bites)}
     color, muted, shades = THEMES[theme]
     palette = shades.split()
     height = 272 if snake else 241
     shares = ', '.join(f'{name} {p}' for name, p in legend)
-    label = (f'Token usage snake for {year}, eating from least to most. {total} tokens. {shares}.'
+    label = (f'Token usage snake for {year}, eating only days with recorded usage. {total} tokens. {shares}.'
              if snake else f'Token activity heatmap for {year}: {total} tokens. Companies: {shares}.')
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 {height}" width="855" height="{height}" role="img" aria-label="{label}" '
            '''font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>''']
     if snake:
-        out.append(_style(cells, palette))
+        out.append(_style(cells, trail, bites, palette))
     out.append(f'<text x="855" y="{22 if snake else 24}" font-size="13" text-anchor="end"><tspan fill="{color}" font-weight="600">{total}</tspan>'
                f'<tspan fill="{muted}" dx="{6 if snake else 5}">tokens in {year}</tspan></text>')
     side = '13' if snake else '13.0'
-    for i, (x, y, level, day, n) in enumerate(cells):
-        cls = f'class="cell e{i}" ' if snake else ''
+    for x, y, level, day, n in cells:
+        cls = f'class="cell e{targets[day]}" ' if day in targets else ''
         title = f'<title>{day}: {n:,} tokens</title>' if n else ''
         end = f'>{title}</rect>' if snake or n else '/>'
         out.append(f'<rect {cls}x="{x:.1f}" y="{y:.1f}" width="{side}" height="{side}" rx="3.2" fill="{palette[level]}"{end}')
@@ -204,15 +264,13 @@ def render(repo: Path, daily: dict):
         total = _compact(sum(data.values()))
         legend = _legend(totals[year])
         cells, months = _calendar(year, data)
-        previous = repo / f'assets/token-usage-{year}-light.svg'
-        prior = previous.read_text(encoding='utf-8') if previous.is_file() else ''
-        order = _route(cells, prior)
+        route = _route(cells)
         versions = {}
         for theme in THEMES:
             for kind in ('usage', 'activity'):
                 snake = kind == 'usage'
                 name = f'assets/token-{kind}-{year}-{theme}.svg'
-                svg = _svg(year, total, legend, order if snake else cells, months, theme, snake)
+                svg = _svg(year, total, legend, cells, months, theme, route if snake else None)
                 files[name] = svg.encode('utf-8')
                 if snake:
                     versions[theme] = hashlib.sha256(files[name]).hexdigest()[:12]

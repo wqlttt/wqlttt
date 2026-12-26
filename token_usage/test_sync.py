@@ -2,6 +2,7 @@
 import concurrent.futures
 import json
 from pathlib import Path
+import re
 import subprocess
 import tempfile
 import threading
@@ -25,6 +26,42 @@ def write(path, value):
 
 
 class TestSync(unittest.TestCase):
+    def test_snake_only_eats_active_days(self):
+        daily = {"2027-12-31": {"OpenAI": 15}, "2028-01-01": {"Cursor": 4},
+                 "2028-02-29": {"OpenAI": 8}, "2028-03-01": {"Cursor": 0},
+                 "2028-12-31": {"DeepSeek": 32}}
+        with tempfile.TemporaryDirectory() as root:
+            repo = Path(root)
+            (repo/"README.md").write_text('## Token Usage\n\n<picture>\n'
+                '<source srcset="assets/token-usage-2027-dark.svg">\n'
+                '<img src="assets/token-usage-2027-light.svg">\n</picture>\n')
+            render(repo, daily)
+            for year, days, active in ((2027, 365, 1), (2028, 366, 3)):
+                for theme in ("light", "dark"):
+                    with self.subTest(year=year, theme=theme):
+                        heatmap = ET.parse(repo/"assets"/f"token-activity-{year}-{theme}.svg")
+                        snake = ET.parse(repo/"assets"/f"token-usage-{year}-{theme}.svg")
+                        grid = {(r.get("x"), r.get("y")): r for r in heatmap.findall(".//{*}rect")
+                                if float(r.get("width")) == 13}
+                        self.assertEqual(len(grid), days)
+                        eaten = []
+                        for r in snake.findall(".//{*}rect"):
+                            key = (r.get("x"), r.get("y"))
+                            if key not in grid:
+                                continue
+                            original = grid.pop(key)
+                            self.assertEqual(r.get("fill"), original.get("fill"))
+                            names = re.findall(r"\be\d+\b", r.get("class", ""))
+                            self.assertEqual(len(names), int(original.find("{*}title") is not None))
+                            eaten.extend(names)
+                        self.assertFalse(grid)
+                        self.assertCountEqual(eaten, [f"e{i}" for i in range(active)])
+                        css = snake.findtext(".//{*}style")
+                        self.assertCountEqual(re.findall(r"@keyframes\s+(e\d+)\b", css), eaten)
+                        duration = int(re.search(r"animation-duration:(\d+)ms", css)[1])
+                        first = float(re.search(r"@keyframes e0\{0%,([\d.]+)%", css)[1])
+                        self.assertLessEqual(duration * first / 100, 200)
+
     def test_snapshot(self):
         d = "2026-12-11"
         first = {d: {"codex": {"OpenAI": 9}, "dsh": {"DeepSeek": 8}}}
