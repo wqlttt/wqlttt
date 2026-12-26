@@ -1,8 +1,8 @@
 ## Token Usage
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-dark.svg?v=70e743097474">
-  <img alt="Token usage for 2026, cells disappear after they are eaten" src="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-light.svg?v=5b43cc942572" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-dark.svg?v=fd679d581fdc">
+  <img alt="Token usage for 2026, cells disappear after they are eaten" src="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-light.svg?v=a642655969cc" width="100%">
 </picture>
 
 <picture>
