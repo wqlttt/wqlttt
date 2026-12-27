@@ -496,8 +496,11 @@
     "antigravity": {
       "Antigravity": 26584515
     },
+    "claude": {
+      "Anthropic": 3326994
+    },
     "codex": {
-      "OpenAI": 76648205
+      "OpenAI": 320944775
     }
   }
 }
