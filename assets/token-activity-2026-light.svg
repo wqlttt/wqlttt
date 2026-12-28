@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 241" width="855" height="241" role="img" aria-label="Token activity heatmap for 2026: 18.1B tokens. Companies: Anthropic 38.1%, OpenAI 21.9%, DeepSeek 21.0%, Antigravity 9.1%, Cursor 7.2%, Other 2.6%." font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>
-<text x="855" y="24" font-size="13" text-anchor="end"><tspan fill="#1F1F23" font-weight="600">18.1B</tspan><tspan fill="#6E6E76" dx="5">tokens in 2026</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 241" width="855" height="241" role="img" aria-label="Token activity heatmap for 2026: 18.4B tokens. Companies: Anthropic 37.7%, OpenAI 22.9%, DeepSeek 20.7%, Antigravity 9.0%, Cursor 7.1%, Other 2.6%." font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>
+<text x="855" y="24" font-size="13" text-anchor="end"><tspan fill="#1F1F23" font-weight="600">18.4B</tspan><tspan fill="#6E6E76" dx="5">tokens in 2026</tspan></text>
 <rect x="0.0" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="0.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="0.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-01-03: 965,194 tokens</title></rect>
@@ -151,7 +151,7 @@
 <rect x="340.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="340.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="356.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
-<rect x="356.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2026-06-01: 49,354,514 tokens</title></rect>
+<rect x="356.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#D2602F"><title>2026-06-01: 49,354,514 tokens</title></rect>
 <rect x="356.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="356.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-06-03: 71,052 tokens</title></rect>
 <rect x="356.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
@@ -195,7 +195,7 @@
 <rect x="453.6" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-07-12: 3,682,365 tokens</title></rect>
 <rect x="453.6" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-07-13: 14,520,786 tokens</title></rect>
 <rect x="453.6" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-07-14: 633,664 tokens</title></rect>
-<rect x="453.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-07-15: 2,924,852 tokens</title></rect>
+<rect x="453.6" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#F4B79A"><title>2026-07-15: 2,924,852 tokens</title></rect>
 <rect x="453.6" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="453.6" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="453.6" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
@@ -360,9 +360,9 @@
 <rect x="826.2" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-24: 200,842,594 tokens</title></rect>
 <rect x="826.2" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-25: 141,173,600 tokens</title></rect>
 <rect x="826.2" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-26: 171,787,503 tokens</title></rect>
-<rect x="842.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-27: 1,028,491,997 tokens</title></rect>
-<rect x="842.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-28: 297,782,559 tokens</title></rect>
-<rect x="842.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
+<rect x="842.4" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-27: 1,029,791,635 tokens</title></rect>
+<rect x="842.4" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#A3401A"><title>2026-12-28: 594,713,966 tokens</title></rect>
+<rect x="842.4" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2026-12-29: 114,986 tokens</title></rect>
 <rect x="842.4" y="94.6" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="842.4" y="110.8" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <text x="0.0" y="172.6" font-size="12" fill="#6E6E76">Jan</text>
@@ -379,15 +379,15 @@
 <text x="793.8" y="172.6" font-size="12" fill="#6E6E76">Dec</text>
 <text x="0" y="206.6" font-size="12.5" fill="#6E6E76">Companies</text>
 <circle cx="81.0" cy="202.1" r="4.5" fill="#D97757"/>
-<text x="92.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Anthropic</tspan><tspan fill="#6E6E76" dx="6">38.1%</tspan></text>
+<text x="92.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Anthropic</tspan><tspan fill="#6E6E76" dx="6">37.7%</tspan></text>
 <circle cx="193.0" cy="202.1" r="4.5" fill="#6B6F9D"/>
-<text x="204.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">OpenAI</tspan><tspan fill="#6E6E76" dx="6">21.9%</tspan></text>
+<text x="204.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">OpenAI</tspan><tspan fill="#6E6E76" dx="6">22.9%</tspan></text>
 <circle cx="305.0" cy="202.1" r="4.5" fill="#4D6BFE"/>
-<text x="316.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">DeepSeek</tspan><tspan fill="#6E6E76" dx="6">21.0%</tspan></text>
+<text x="316.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">DeepSeek</tspan><tspan fill="#6E6E76" dx="6">20.7%</tspan></text>
 <circle cx="417.0" cy="202.1" r="4.5" fill="#1A73E8"/>
-<text x="428.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Antigravity</tspan><tspan fill="#6E6E76" dx="6">9.1%</tspan></text>
+<text x="428.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Antigravity</tspan><tspan fill="#6E6E76" dx="6">9.0%</tspan></text>
 <circle cx="529.0" cy="202.1" r="4.5" fill="#9A8F7A"/>
-<text x="540.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Cursor</tspan><tspan fill="#6E6E76" dx="6">7.2%</tspan></text>
+<text x="540.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Cursor</tspan><tspan fill="#6E6E76" dx="6">7.1%</tspan></text>
 <circle cx="641.0" cy="202.1" r="4.5" fill="#C9C9D1"/>
 <text x="652.0" y="206.6" font-size="13"><tspan fill="#1F1F23" font-weight="500">Other</tspan><tspan fill="#6E6E76" dx="6">2.6%</tspan></text>
 <text x="746.4" y="234.6" font-size="11.5" fill="#6E6E76" text-anchor="end">Less</text>

@@ -500,7 +500,23 @@
       "Anthropic": 3326994
     },
     "codex": {
-      "OpenAI": 320944775
+      "OpenAI": 322244413
+    }
+  },
+  "2026-12-28": {
+    "antigravity": {
+      "Antigravity": 7159164
+    },
+    "claude": {
+      "Anthropic": 42343845
+    },
+    "codex": {
+      "OpenAI": 247428398
+    }
+  },
+  "2026-12-29": {
+    "codex": {
+      "OpenAI": 114986
     }
   }
 }
