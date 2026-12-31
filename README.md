@@ -1,8 +1,8 @@
 ## Token Usage
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-dark.svg?v=748194d6a550">
-  <img alt="Token usage for 2026, active days turn gray as the snake passes" src="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-light.svg?v=78ffb20467f0" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-dark.svg?v=d8b9db9bc568">
+  <img alt="Token usage for 2026, active days turn gray as the snake passes" src="https://raw.githubusercontent.com/wqlttt/wqlttt/main/assets/token-usage-2026-light.svg?v=241893b944cb" width="100%">
 </picture>
 
 <picture>
