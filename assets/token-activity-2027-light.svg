@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 241" width="855" height="241" role="img" aria-label="Token activity heatmap for 2027: 2.8M tokens. Companies: OpenAI 100.0%." font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>
-<text x="855" y="24" font-size="13" text-anchor="end"><tspan fill="#1F1F23" font-weight="600">2.8M</tspan><tspan fill="#6E6E76" dx="5">tokens in 2027</tspan></text>
-<rect x="0.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2027-01-01: 2,345,533 tokens</title></rect>
-<rect x="0.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2027-01-02: 469,472 tokens</title></rect>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 241" width="855" height="241" role="img" aria-label="Token activity heatmap for 2027: 147.7M tokens. Companies: OpenAI 100.0%." font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>
+<text x="855" y="24" font-size="13" text-anchor="end"><tspan fill="#1F1F23" font-weight="600">147.7M</tspan><tspan fill="#6E6E76" dx="5">tokens in 2027</tspan></text>
+<rect x="0.0" y="127.0" width="13.0" height="13.0" rx="3.2" fill="#FBE3D6"><title>2027-01-01: 3,217,492 tokens</title></rect>
+<rect x="0.0" y="143.2" width="13.0" height="13.0" rx="3.2" fill="#E98A62"><title>2027-01-02: 144,467,266 tokens</title></rect>
 <rect x="16.2" y="46.0" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="16.2" y="62.2" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
 <rect x="16.2" y="78.4" width="13.0" height="13.0" rx="3.2" fill="#EFEFF1"/>
